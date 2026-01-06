@@ -50,3 +50,4 @@ ls --color=auto
 more pa
 more ./package.json
 clear
+ls --color=auto
