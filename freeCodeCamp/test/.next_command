@@ -154,3 +154,15 @@ touch background.jpg
 cd ../../..
 cd images
 ls --color=auto
+mv ./header.png website
+mv ./header.png ./website
+mv ./header.png ..
+mv ./header.png /..
+ls --color=auto
+pwd
+ls --color=auto website
+cd website
+ls --color=auto
+rm website
+touch header.png
+mv header.png ..
