@@ -93,3 +93,4 @@ touch footer.jpeg
 list
 ls --color=auto
 touch roboto.font
+touch lato.font
