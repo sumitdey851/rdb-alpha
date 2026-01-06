@@ -170,3 +170,12 @@ ls --color=auto
 cd ..
 ls --color=auto
 find -name images
+mv ./header.png ./c
+mv ./header.png ./client/assets/images/
+ls --color=auto
+ls --color=auto c
+rm c
+touch header.png
+ls --color=auto
+find -name images
+mv ./header.png ./client/assets/images/
