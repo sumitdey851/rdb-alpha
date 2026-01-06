@@ -124,3 +124,4 @@ mv ./lato.font lato.tff
 mv lato.tff lato.ttf
 mv menlo.font menlo.otf
 ls --color=auto
+mkdir fonts
